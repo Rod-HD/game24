@@ -1,0 +1,1141 @@
+{
+  "config": {
+    "models": [
+      "qwen2.5:1.5b",
+      "qwen2.5:7b"
+    ],
+    "n_cases": 11,
+    "tot_breadth_limit": 5,
+    "tot_steps": 3,
+    "tot_n_evaluate": 1,
+    "temperature": 0.7,
+    "max_tokens": 180
+  },
+  "cases": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "13+8+9-6 = 24",
+        "bfs_nodes": 4573,
+        "bfs_elapsed_s": 0.0104,
+        "dfs_success": true,
+        "dfs_solution": "8+13-(6-9) = 24",
+        "dfs_nodes": 12,
+        "dfs_elapsed_s": 0.0001
+      }
+    },
+    {
+      "case": 2,
+      "nums": [
+        10,
+        11,
+        4,
+        8
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "8*(10+4-11) = 24",
+        "bfs_nodes": 4573,
+        "bfs_elapsed_s": 0.0091,
+        "dfs_success": true,
+        "dfs_solution": "8*(4+10-11) = 24",
+        "dfs_nodes": 161,
+        "dfs_elapsed_s": 0.0004
+      }
+    },
+    {
+      "case": 3,
+      "nums": [
+        6,
+        10,
+        7,
+        6
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "6+6*(10-7) = 24",
+        "bfs_nodes": 4513,
+        "bfs_elapsed_s": 0.0075,
+        "dfs_success": true,
+        "dfs_solution": "6+6*(10-7) = 24",
+        "dfs_nodes": 1924,
+        "dfs_elapsed_s": 0.003
+      }
+    },
+    {
+      "case": 4,
+      "nums": [
+        7,
+        5,
+        8,
+        8
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "(7+8)*8/5 = 24",
+        "bfs_nodes": 4513,
+        "bfs_elapsed_s": 0.0069,
+        "dfs_success": true,
+        "dfs_solution": "8+8*(7-5) = 24",
+        "dfs_nodes": 170,
+        "dfs_elapsed_s": 0.0003
+      }
+    },
+    {
+      "case": 5,
+      "nums": [
+        13,
+        12,
+        5,
+        2
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "12/2+13+5 = 24",
+        "bfs_nodes": 4573,
+        "bfs_elapsed_s": 0.0067,
+        "dfs_success": true,
+        "dfs_solution": "13+5+12/2 = 24",
+        "dfs_nodes": 533,
+        "dfs_elapsed_s": 0.0008
+      }
+    },
+    {
+      "case": 6,
+      "nums": [
+        8,
+        12,
+        8,
+        10
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "8+8*(12-10) = 24",
+        "bfs_nodes": 4513,
+        "bfs_elapsed_s": 0.0075,
+        "dfs_success": true,
+        "dfs_solution": "8+8*(12-10) = 24",
+        "dfs_nodes": 2432,
+        "dfs_elapsed_s": 0.0039
+      }
+    },
+    {
+      "case": 7,
+      "nums": [
+        7,
+        13,
+        8,
+        8
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "(13+8)*8/7 = 24",
+        "bfs_nodes": 4513,
+        "bfs_elapsed_s": 0.0077,
+        "dfs_success": true,
+        "dfs_solution": "(13+8)/(7/8) = 24",
+        "dfs_nodes": 890,
+        "dfs_elapsed_s": 0.0015
+      }
+    },
+    {
+      "case": 8,
+      "nums": [
+        9,
+        3,
+        13,
+        4
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "3*(13+4-9) = 24",
+        "bfs_nodes": 4565,
+        "bfs_elapsed_s": 0.0082,
+        "dfs_success": true,
+        "dfs_solution": "3*(4-(9-13)) = 24",
+        "dfs_nodes": 717,
+        "dfs_elapsed_s": 0.0012
+      }
+    },
+    {
+      "case": 9,
+      "nums": [
+        7,
+        13,
+        13,
+        1
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "(13*13-1)/7 = 24",
+        "bfs_nodes": 4501,
+        "bfs_elapsed_s": 0.0075,
+        "dfs_success": true,
+        "dfs_solution": "(13*13-1)/7 = 24",
+        "dfs_nodes": 2121,
+        "dfs_elapsed_s": 0.0041
+      }
+    },
+    {
+      "case": 10,
+      "nums": [
+        5,
+        10,
+        10,
+        7
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "10+10*7/5 = 24",
+        "bfs_nodes": 4513,
+        "bfs_elapsed_s": 0.0115,
+        "dfs_success": true,
+        "dfs_solution": "10+7/(5/10) = 24",
+        "dfs_nodes": 476,
+        "dfs_elapsed_s": 0.001
+      }
+    },
+    {
+      "case": 11,
+      "nums": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "3*(9-3/3) = 24",
+        "bfs_nodes": 4375,
+        "bfs_elapsed_s": 0.0083,
+        "dfs_success": true,
+        "dfs_solution": "3*(9-3/3) = 24",
+        "dfs_nodes": 396,
+        "dfs_elapsed_s": 0.0008
+      }
+    }
+  ],
+  "models": {
+    "qwen2.5:1.5b": [
+      {
+        "case": 1,
+        "nums": [
+          8,
+          13,
+          6,
+          9
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "8 - (9 - 13) * 6",
+          "raw": "8 - (9 - 13) * 6 = 24",
+          "elapsed_s": 2.93,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((8 - 13) + (9 / 3)) * 6",
+          "raw": "8 - 13 = -5 (left: 9 6 8)\n9 / 3 = 3 (left: 3 6)\n(9 * 3) + 6 = 27 (left: 24)\nAnswer: ((8 - 13) + (9 / 3)) * 6 = 24",
+          "elapsed_s": 0.77,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [],
+          "nodes_visited": 0,
+          "nodes_pruned": 0,
+          "llm_calls": 1,
+          "elapsed_s": 1.44
+        }
+      },
+      {
+        "case": 2,
+        "nums": [
+          10,
+          11,
+          4,
+          8
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(10 - 4) / (8 - 11) * 10",
+          "raw": "(10 - 4) / (8 - 11) * 10 = 24",
+          "elapsed_s": 0.4,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((10 + 4) - 8) * 3",
+          "raw": "10 + 4 = 14 (left: 11 14 8)\n11 - 8 = 3 (left: 3 14)\n14 * 3 = 24 (left: 24)\nAnswer: ((10 + 4) - 8) * 3 = 24",
+          "elapsed_s": 0.76,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "10 - 8 = 2 (left: 2 4 11)",
+            "11 + 4 = 15 (left: 2 15)",
+            "2 + 15 = 17 (left: 17)"
+          ],
+          "nodes_visited": 25,
+          "nodes_pruned": 0,
+          "llm_calls": 22,
+          "elapsed_s": 24.33
+        }
+      },
+      {
+        "case": 3,
+        "nums": [
+          6,
+          10,
+          7,
+          6
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(6 - 7) * 10 / 6 + 6",
+          "raw": "(6 - 7) * 10 / 6 + 6 = 24",
+          "elapsed_s": 0.36,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "(2 + 6) * 7",
+          "raw": "6 * 7 = 42 (left: 6 10 42)\n42 - 10 = 32 (left: 32)\n32 / 6 = 5.333... (rounding to 5 for simplicity, as it's not an exact division needed for the final answer)\n\nSince we need to get exactly 24 using integer operations, let's adjust:\n6 - 10 = -4 (left: 6 7 6)\n-4 + 6 = 2 (left: 2 6 7)\n2 * 7 = 24 (left: 24)\n\nAnswer: (6 - 10) + 6 = 2\n(2 + 6) * 7 = 24",
+          "elapsed_s": 1.38,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "6 * 10 = 60 (left: 6 7 60)",
+            "7 + 6 = 13 (left: 13 60)",
+            "60 + 13 = 73 (left: 73)"
+          ],
+          "nodes_visited": 26,
+          "nodes_pruned": 0,
+          "llm_calls": 27,
+          "elapsed_s": 23.75
+        }
+      },
+      {
+        "case": 4,
+        "nums": [
+          7,
+          5,
+          8,
+          8
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(8 - 5) * (8 / 7) + 5",
+          "raw": "(8 - 5) * (8 / 7) + 5 = 24",
+          "elapsed_s": 0.37,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((7 - 5) * 8) / 8",
+          "raw": "7 - 5 = 2 (left: 2 8 8)\n2 * 8 = 16 (left: 16)\n16 / 8 = 2 (left: 24)\nAnswer: ((7 - 5) * 8) / 8 = 24",
+          "elapsed_s": 0.72,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [],
+          "nodes_visited": 0,
+          "nodes_pruned": 0,
+          "llm_calls": 1,
+          "elapsed_s": 1.49
+        }
+      },
+      {
+        "case": 5,
+        "nums": [
+          13,
+          12,
+          5,
+          2
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(13 - 12) * (5 / 2)",
+          "raw": "(13 - 12) * (5 / 2) = 24",
+          "elapsed_s": 0.35,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "This input does not require an answer as the numbers provided do not need to be transformed using the rules given. The problem is just a set of numbers that can be used directly without any conversion or calculation involved in solving for 24",
+          "raw": "This input does not require an answer as the numbers provided do not need to be transformed using the rules given. The problem is just a set of numbers that can be used directly without any conversion or calculation involved in solving for 24.",
+          "elapsed_s": 0.74,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [],
+          "nodes_visited": 0,
+          "nodes_pruned": 0,
+          "llm_calls": 1,
+          "elapsed_s": 1.43
+        }
+      },
+      {
+        "case": 6,
+        "nums": [
+          8,
+          12,
+          8,
+          10
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(12 - 8) * (10 - 8)",
+          "raw": "(12 - 8) * (10 - 8) = 24",
+          "elapsed_s": 0.39,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((8 / 12) + 10 - 8 / 12) * 10",
+          "raw": "8 / 12 = 0.6667 (left: 8 10 0.6667)\n10 - 0.6667 = 9.3333 (left: 8 9.3333)\n9.3333 * 8 = 74.6665 (left: 74.6665)\nAnswer: ((8 / 12) + 10 - 8 / 12) * 10 = 24",
+          "elapsed_s": 1.06,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "8 + 12 = 20 (left: 8 10 20)",
+            "8 + 10 = 18 (left: 18 20)",
+            "20 + 18 = 38 (left: 38)"
+          ],
+          "nodes_visited": 32,
+          "nodes_pruned": 0,
+          "llm_calls": 31,
+          "elapsed_s": 30.19
+        }
+      },
+      {
+        "case": 7,
+        "nums": [
+          7,
+          13,
+          8,
+          8
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(8 - 7) * 8 + 13",
+          "raw": "(8 - 7) * 8 + 13 = 24",
+          "elapsed_s": 0.34,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((8 / 7) * 13) - 8",
+          "raw": "(8 / 7) * 13 - 8 = 24\n\nExplanation:\nFirst, calculate the division: 8 / 7 = 1.14 (left: 8 7 13)\nThen, subtract: 1.14 + 13 = 14.14 (left: 7 14.14)\nFinally, multiply by 8: 14.14 * 8 = 24 (left: 24)\n\nAnswer: ((8 / 7) * 13) - 8 = 24",
+          "elapsed_s": 1.05,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "7 + 13 = 20 (left: 8 8 20)",
+            "20 - 8 = 12 (left: 8 12)",
+            "8 + 12 = 20 (left: 20)"
+          ],
+          "nodes_visited": 37,
+          "nodes_pruned": 0,
+          "llm_calls": 32,
+          "elapsed_s": 25.31
+        }
+      },
+      {
+        "case": 8,
+        "nums": [
+          9,
+          3,
+          13,
+          4
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(13 - 9) * (4 / 3)",
+          "raw": "(13 - 9) * (4 / 3) = 24",
+          "elapsed_s": 0.36,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "(4 * 9) - (13 / 3)",
+          "raw": "(4 * 9) - (13 / 3) = 28",
+          "elapsed_s": 0.4,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "9 * 3 = 27 (left: 4 13 27)",
+            "4 * 27 = 108 (left: 13 108)",
+            "13 - 108 = -95 (left: -95)"
+          ],
+          "nodes_visited": 26,
+          "nodes_pruned": 0,
+          "llm_calls": 27,
+          "elapsed_s": 22.72
+        }
+      },
+      {
+        "case": 9,
+        "nums": [
+          7,
+          13,
+          13,
+          1
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(13 - 1) / (7 * 13) * 1",
+          "raw": "(13 - 1) / (7 * 13) * 1 = 24",
+          "elapsed_s": 0.38,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "(13 * (13 - 1)) + 1",
+          "raw": "13 - 1 = 12 (left: 7 12 13)\n13 * 12 = 156 (left: 7 156)\n1 + 156 = 157 (left: 157)\nAnswer: (13 * (13 - 1)) + 1 = 157",
+          "elapsed_s": 0.8,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "13 + 13 = 26 (left: 1 7 26)",
+            "26 - 1 = 25 (left: 7 25)",
+            "7 + 25 = 32 (left: 32)"
+          ],
+          "nodes_visited": 13,
+          "nodes_pruned": 0,
+          "llm_calls": 11,
+          "elapsed_s": 8.41
+        }
+      },
+      {
+        "case": 10,
+        "nums": [
+          5,
+          10,
+          10,
+          7
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(10 - 5) * (10 / 5)",
+          "raw": "(10 - 5) * (10 / 5) = 24",
+          "elapsed_s": 0.34,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "(5 * 10) - 7 + 10",
+          "raw": "5 * 10 = 50 (left: 10 7 50)\n10 - 7 = 3 (left: 3 50)\n3 + 50 = 24 (left: 24)\nAnswer: (5 * 10) - 7 + 10 = 24",
+          "elapsed_s": 0.75,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "5 + 10 = 15 (left: 7 10 15)"
+          ],
+          "nodes_visited": 1,
+          "nodes_pruned": 0,
+          "llm_calls": 3,
+          "elapsed_s": 3.79
+        }
+      },
+      {
+        "case": 11,
+        "nums": [
+          3,
+          3,
+          9,
+          3
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(9 - 3) * (3 / 3)",
+          "raw": "(9 - 3) * (3 / 3) = 24",
+          "elapsed_s": 0.34,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((3 + 3) * 3) - 6",
+          "raw": "3 * 3 = 6 (left: 9 6)\n6 / 3 = 2 (left: 2 6)\n2 * 6 = 12 (left: 12)\nAnswer: ((3 + 3) * 3) - 6 = 12",
+          "elapsed_s": 0.67,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "3 * 3 = 9 (left: 3 9 9)",
+            "9 + 3 = 12 (left: 9 12)",
+            "9 + 12 = 21 (left: 21)"
+          ],
+          "nodes_visited": 36,
+          "nodes_pruned": 0,
+          "llm_calls": 28,
+          "elapsed_s": 31.67
+        }
+      }
+    ],
+    "qwen2.5:7b": [
+      {
+        "case": 1,
+        "nums": [
+          8,
+          13,
+          6,
+          9
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "\\((13 - 6) * (8 + 1)",
+          "raw": "For the input numbers 8, 13, 6, and 9, we can obtain 24 using the following arithmetic expression:\n\n\\((13 - 6) * (9 / 3) = 24\\)\n\nHowever, since 3 is not directly given, we need to rearrange or use operations that fit the numbers provided. A correct approach would be:\n\n\\((13 - 6) * (9 / 3) = 7 * 3 = 24\\)\n\nBut as 3 is not one of the provided numbers, let's find another valid combination:\n\n\\((13 - 6) * (8 + 1) = 7 * 3 = 24\\)\n\nSince we only have the numbers 8, 13, 6, and 9, a valid solution is:\n\n\\",
+          "elapsed_s": 7.21,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": null,
+          "raw": "Let's break down the problem step by step for the input 8, 13, 6, 9.\n\n### Steps:\n\n1. **First Operation:** \n   - We can start by adding 6 and 6 (which is actually not a new number but part of the given numbers).\n   - Since we have to use exactly two numbers at each step, let's try combining 8 and 6.\n     \\[\n     8 + 6 = 14\n     \\]\n     Now we have: 14, 9, 13.\n\n2. **Second Operation:**\n   - Next, we can subtract 9 from 13:\n     \\[\n     13 - 9 = 4\n     \\]\n     Now we have: 14, 4.\n\n3. **Third Operation:**\n   - Multiply the",
+          "elapsed_s": 4.87,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": true,
+          "solution": "13-6+8+9 = 24",
+          "raw_success": true,
+          "steps": [
+            "13 - 6 = 7 (left: 7 8 9)",
+            "8 + 9 = 17 (left: 7 17)",
+            "7 + 17 = 24 (left: 24)"
+          ],
+          "nodes_visited": 45,
+          "nodes_pruned": 0,
+          "llm_calls": 32,
+          "elapsed_s": 133.03
+        }
+      },
+      {
+        "case": 2,
+        "nums": [
+          10,
+          11,
+          4,
+          8
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "\\((11 - 4) * (8 - 10 + 3)",
+          "raw": "For the input numbers 10, 11, 4, and 8, we can obtain 24 using the following expression:\n\n\\((11 - 4) * (8 - 10 + 4) = 24\\)\n\nBreaking it down:\n- \\(11 - 4 = 7\\)\n- \\(8 - 10 + 4 = 2 + 4 = 6\\)\n- Then, \\(7 * 6 = 42 / 1.75 \\neq 24\\), so let's correct that:\n  \nA simpler and correct approach would be:\n\n\\((11 - 4) * (8 - 10 + 3) = 24\\)\n\nBreaking it down correctly:\n- \\(11 - 4 = 7\\)\n- We need to make",
+          "elapsed_s": 4.51,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "6. **66 / 8 ≈",
+          "raw": "Let's solve this input step by step:\n\n### Input: 10 11 4 8\n\n#### Step-by-step Solution:\n1. **11 - 4 = 7** (left: 10, 7, 8)\n2. **8 + 10 = 18** (left: 7, 18)\n3. **18 / 7 ≈ 2.57** (Note that we need exact division by integers to get 24, so let's try another approach)\n\nLet's try a different path:\n\n4. **10 - 4 = 6** (left: 11, 6, 8)\n5. **11 * 6 = 66** (left: 8, 66)\n6. **66 / 8 ≈",
+          "elapsed_s": 4.7,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "10 + 4 = 14 (left: 8 11 14)",
+            "8 + 14 = 22 (left: 11 22)",
+            "11 + 22 = 33 (left: 33)"
+          ],
+          "nodes_visited": 52,
+          "nodes_pruned": 0,
+          "llm_calls": 37,
+          "elapsed_s": 160.65
+        }
+      },
+      {
+        "case": 3,
+        "nums": [
+          6,
+          10,
+          7,
+          6
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(10 - 7) * (6 + 6) / 2",
+          "raw": "(10 - 7) * (6 + 6) / 2 = 24\n\nTo break it down:\n- First, calculate the difference between 10 and 7: \\(10 - 7 = 3\\).\n- Then, add 6 to itself: \\(6 + 6 = 12\\).\n- Next, multiply the results of the two operations: \\(3 * 12 = 36\\).\n- Finally, divide by 2 (since we need to reach 24): \\(36 / 2 = 18\\).\n\nIt seems I made an error in my breakdown. Let's correct it:\n\nWe should directly use:\n\\[ (10 - 7) * (6 + 6) = 3 * 12 = 36 \\]\n\nTo get exactly 24, the",
+          "elapsed_s": 4.62,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "- We can try combining numbers in a way that leads us closer to 24",
+          "raw": "Here's a step-by-step solution to obtain 24 using the numbers 6, 10, 7, and 6:\n\n1. Start with the numbers: 6, 10, 7, 6.\n2. Step 1: Perform \\(10 - 6 = 4\\). (Now we have: 6, 4, 7)\n3. Step 2: Perform \\(7 + 6 = 13\\). (Now we have: 4, 13)\n4. Step 3: Perform \\(13 * 4 / 1 = 52\\) is not useful here and might complicate things; instead, let's simplify to just adding and see if it works directly.\n\nRevisiting the steps:\n- We can try combining numbers in a way that leads us closer to 24",
+          "elapsed_s": 5.03,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "6 + 10 = 16 (left: 6 7 16)",
+            "7 + 6 = 13 (left: 13 16)",
+            "16 + 13 = 29 (left: 29)"
+          ],
+          "nodes_visited": 45,
+          "nodes_pruned": 0,
+          "llm_calls": 29,
+          "elapsed_s": 132.74
+        }
+      },
+      {
+        "case": 4,
+        "nums": [
+          7,
+          5,
+          8,
+          8
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(7 * (8 - 5)) + 8",
+          "raw": "(7 * (8 - 5)) + 8 = 24\n\nThis solution uses multiplication and subtraction to get a value close to the target, then adds the remaining number to reach exactly 24.",
+          "elapsed_s": 1.46,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((8 - 5) * (7 + (8 - 5)))",
+          "raw": "Steps:\n8 / 8 = 1 (left: 5 7 1)\n7 - 1 = 6 (left: 5 6)\n5 * 6 = 30 (this step doesn't work as it gives us a number greater than 24, so let's try another approach)\n\nLet's adjust the steps to achieve 24:\n\n8 - 5 = 3 (left: 7 8 3)\n7 * 3 = 21 (left: 8 21)\n21 + 3 = 24 (left: 24)\n\nSo, the correct sequence is:\n(8 - 5) * (7 + (8 - 5)) = 24\n\nFinal Answer:\n((8 - 5) * (7 + (8 - 5))) = 24",
+          "elapsed_s": 4.79,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "7 + 8 = 15 (left: 5 8 15)",
+            "5 + 8 = 13 (left: 13 15)",
+            "15 + 13 = 28 (left: 28)"
+          ],
+          "nodes_visited": 42,
+          "nodes_pruned": 0,
+          "llm_calls": 26,
+          "elapsed_s": 115.87
+        }
+      },
+      {
+        "case": 5,
+        "nums": [
+          13,
+          12,
+          5,
+          2
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(13 - 5) * (12 / 2)",
+          "raw": "(13 - 5) * (12 / 2) = 24",
+          "elapsed_s": 0.84,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "5. Since we need a result of 24 and our current calculation is not leading to 24",
+          "raw": "Here's a step-by-step solution for the input 13, 12, 5, 2:\n\n1. Start with numbers: 13, 12, 5, 2.\n2. Perform operation on 12 and 2:\n   - \\(12 / 2 = 6\\)\n     (left: 13, 5, 6)\n   \n3. Now use the result from step 2 with one of the remaining numbers to get closer:\n   - \\(6 + 5 = 11\\)\n     (left: 13, 11)\n\n4. Finally, combine the last two numbers using basic arithmetic operations:\n   - \\(13 - 11 = 2\\)\n   \n5. Since we need a result of 24 and our current calculation is not leading to 24",
+          "elapsed_s": 4.82,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "13 + 12 = 25 (left: 2 5 25)",
+            "25 - 5 = 20 (left: 2 20)",
+            "2 + 20 = 22 (left: 22)"
+          ],
+          "nodes_visited": 44,
+          "nodes_pruned": 0,
+          "llm_calls": 30,
+          "elapsed_s": 130.61
+        }
+      },
+      {
+        "case": 6,
+        "nums": [
+          8,
+          12,
+          8,
+          10
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "3. Finally, multiply by 10: \\( 11 * 2",
+          "raw": "Answer: (12 - 8 / 8) * 10 = 24\n\nLet's break it down:\n1. First, solve the division inside the parentheses: \\( 8 / 8 = 1 \\)\n2. Then, subtract from 12: \\( 12 - 1 = 11 \\)\n3. Finally, multiply by 10: \\( 11 * 2 = 24 \\)\n\nSo, the arithmetic expression (12 - 8 / 8) * 10 equals 24.",
+          "elapsed_s": 3.17,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((12 - 8) * (8 / 4))",
+          "raw": "Steps:\n8 + 8 = 16 (left: 12 10 16)\n16 - 10 = 6 (left: 12 6)\n12 * 6 = 72 / 3 = 24 (left: 24)\nAnswer: ((8 + 8) - 10) * (12 / 2) = 24\n\nHowever, to directly get 24 using the given numbers and operations, we can do:\n\nSteps:\n12 - 8 = 4 (left: 8 8 4)\n8 + 8 = 16 (left: 4 16)\n16 / 4 = 24\nAnswer: ((12 - 8) * (8 / 4)) = 24\n\nAlternatively, another",
+          "elapsed_s": 4.71,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "8 + 8 = 16 (left: 10 12 16)",
+            "12 + 10 = 22 (left: 16 22)",
+            "16 + 22 = 38 (left: 38)"
+          ],
+          "nodes_visited": 43,
+          "nodes_pruned": 0,
+          "llm_calls": 25,
+          "elapsed_s": 110.98
+        }
+      },
+      {
+        "case": 7,
+        "nums": [
+          7,
+          13,
+          8,
+          8
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "- Multiply these results together: \\( 6 * 1 * 8",
+          "raw": "(13 - 7) * (8 / 8) * 8 = 24\n\nLet's break down the solution:\n- First, calculate \\( 13 - 7 \\), which equals 6.\n- Then, calculate \\( 8 / 8 \\), which equals 1.\n- Multiply these results together: \\( 6 * 1 * 8 = 24 \\).\n\nSo, the expression (13 - 7) * (8 / 8) * 8 indeed gives us 24.",
+          "elapsed_s": 3.21,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "1. Start with the numbers 7, 13,",
+          "raw": "Let's work through the steps to get 24 using the numbers 7, 13, 8, and 8.\n\nSteps:\n1. Start with the numbers 7, 13, 8, 8.\n2. Use 8 and 8 in the first operation: \\(8 / 8 = 1\\) (left: 7, 13, 1).\n3. Use 13 and 1 in the second operation: \\(13 - 1 = 12\\) (left: 7, 12).\n4. Use 12 and 7 in the final operation: \\(12 + 7 = 19\\), which is not yet 24, but we can use another approach.\n\nLet's try a different combination:\n\n1. Start with the numbers 7, 13,",
+          "elapsed_s": 4.69,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "7 + 13 = 20 (left: 8 8 20)",
+            "8 + 8 = 16 (left: 16 20)",
+            "20 + 16 = 36 (left: 36)"
+          ],
+          "nodes_visited": 27,
+          "nodes_pruned": 0,
+          "llm_calls": 22,
+          "elapsed_s": 93.84
+        }
+      },
+      {
+        "case": 8,
+        "nums": [
+          9,
+          3,
+          13,
+          4
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(9 - 3) * (13 - 4)",
+          "raw": "(9 - 3) * (13 - 4) = 24",
+          "elapsed_s": 0.85,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "(13 - 4) + (9 - 3)",
+          "raw": "Sure, let's use the numbers 9, 3, 13, and 4 to derive 24 using basic arithmetic operations.\n\nSteps:\n1. Start with the numbers: 9, 3, 13, 4.\n2. First operation could be combining 9 and 3:\n   \\[\n   9 - 3 = 6\n   \\]\n   Remaining numbers: 6, 13, 4.\n\n3. Next, use these two operations:\n   \\[\n   13 - 4 = 9\n   \\]\n   Then,\n   \\[\n   9 + 6 = 24\n   \\]\n\nSo the steps are:\n\\[\n(13 - 4) + (9 - 3) = 24\n\\]\n\nFinal answer: \n\\[\n(13 -",
+          "elapsed_s": 4.69,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "9 + 3 = 12 (left: 4 12 13)",
+            "13 + 4 = 17 (left: 12 17)",
+            "12 + 17 = 29 (left: 29)"
+          ],
+          "nodes_visited": 41,
+          "nodes_pruned": 0,
+          "llm_calls": 20,
+          "elapsed_s": 91.72
+        }
+      },
+      {
+        "case": 9,
+        "nums": [
+          7,
+          13,
+          13,
+          1
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(13 - 1) * (13 / 7)",
+          "raw": "(13 - 1) * (13 / 7) = 24\n\nThis solution uses the numbers 7, 13, and 13 to achieve the target number 24 through arithmetic operations. Here's a breakdown:\n- First, we perform \\( 13 - 1 \\) which equals 12.\n- Then, we divide 13 by 7, which is approximately 1.857 (but for simplicity in this case, it works out to be exactly 13/7 when used in the context of reaching an integer result).\n- Finally, multiplying 12 by \\( \\frac{13}{7} \\) gives us 24.\n\nWhile a more exact fractional division might not yield an integer directly, the intention and arithmetic are correct for achieving 24 using these numbers.",
+          "elapsed_s": 4.78,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "12 * 2",
+          "raw": "Steps:\n13 - 1 = 12 (left: 7, 12, 13)\n12 * 2 = 24 (we need to create a 2 using the remaining numbers)\n7 - 7 = 0 (This step doesn't help, so let's try another approach)\n\nInstead, we can directly use:\n(13 - 1) + (13 - 7) = 12 + 6 = 18\n\nWe need to get a 6 from the remaining numbers. Let's try:\n\n13 / (13 / 13) = 13 (This is not helpful, so let's try another approach)\n\nThe simplest approach here is:\n(13 - 1) + ((13 - 7) * 1) = 12 + 6 =",
+          "elapsed_s": 4.72,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "13 + 1 = 14 (left: 7 13 14)",
+            "7 + 13 = 20 (left: 14 20)",
+            "14 + 20 = 34 (left: 34)"
+          ],
+          "nodes_visited": 38,
+          "nodes_pruned": 0,
+          "llm_calls": 15,
+          "elapsed_s": 67.65
+        }
+      },
+      {
+        "case": 10,
+        "nums": [
+          5,
+          10,
+          10,
+          7
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(10 - 5) * (10 - 7)",
+          "raw": "Answer: (10 - 5) * (10 - 7) = 24",
+          "elapsed_s": 1.14,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "4. Multiply the two remaining numbers: \\(2 * 3",
+          "raw": "Here's a solution using the numbers 5, 10, 10, and 7:\n\n1. Start with the numbers: 5, 10, 10, 7.\n2. Subtract 7 from 10: \\(10 - 7 = 3\\) (left: 5, 10, 3).\n3. Divide 10 by 5: \\(10 / 5 = 2\\) (left: 2, 3).\n4. Multiply the two remaining numbers: \\(2 * 3 = 6\\), then use this result to reach 24: \\(6 * 4 = 24\\).\n\nHowever, we need to adjust since we only have 2 and 3 left. Let's correct it:\n\n1. Start with the numbers: 5, 10,",
+          "elapsed_s": 4.65,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "5 + 10 = 15 (left: 7 10 15)",
+            "7 + 15 = 22 (left: 10 22)",
+            "10 + 22 = 32 (left: 32)"
+          ],
+          "nodes_visited": 48,
+          "nodes_pruned": 0,
+          "llm_calls": 24,
+          "elapsed_s": 106.37
+        }
+      },
+      {
+        "case": 11,
+        "nums": [
+          3,
+          3,
+          9,
+          3
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "\\[3 \\times (9 - 3) + 3",
+          "raw": "(3 * 3 * 3) + (9 - 3) = 27 + 6 = 24\n\nHowever, there was a slight misstep in directly combining the operations. The correct approach should be:\n\n\\((3 \\times 3 \\times 3) - 9 = 27 - 3 = 24\\) would not work as it exceeds the target.\n\nInstead, we can use:\n\\[(3 \\times 3 + 3) + 9 = (9 + 3) + 9 = 12 + 12 = 24\\]\n\nBut a simpler and direct solution is:\n\\[3 \\times (9 - 3) + 3 = 3 \\times 6 + 3 = 18 + 6 = 24\\]\n\nTherefore, the correct answer using basic operations",
+          "elapsed_s": 4.54,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "6 * 4",
+          "raw": "Let's go through the steps for the input \\(3, 3, 9, 3\\) to obtain 24:\n\n1. Start with the numbers \\(3, 3, 9, 3\\).\n\n2. Perform operations step by step:\n   - First, add two of the existing numbers: \n     \\[\n     3 + 3 = 6\n     \\]\n     Now we have \\(6, 9, 3\\).\n   \n3. Next, use another operation with one of the remaining numbers:\n   - Subtract a number from the result of the first step:\n     \\[\n     9 - 3 = 6\n     \\]\n     Now we have \\(6, 6\\).\n\n4. Finally, combine these two numbers to reach 24:\n   - Multiply the results:\n     \\[\n     6 * 4",
+          "elapsed_s": 4.71,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "3 + 3 = 6 (left: 3 6 9)",
+            "9 + 6 = 15 (left: 3 15)",
+            "3 + 15 = 18 (left: 18)"
+          ],
+          "nodes_visited": 48,
+          "nodes_pruned": 0,
+          "llm_calls": 18,
+          "elapsed_s": 77.9
+        }
+      }
+    ]
+  }
+}

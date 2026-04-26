@@ -1,0 +1,4 @@
+tabulate
+openai
+python-dotenv
+pypdf

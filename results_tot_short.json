@@ -1,0 +1,241 @@
+{
+  "groq-70b": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "success": false,
+      "elapsed_s": 220.17,
+      "nodes_visited": 0,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [],
+      "note": "rate_limit_exhausted"
+    }
+  ],
+  "groq-8b": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "success": true,
+      "elapsed_s": 296.92,
+      "nodes_visited": 75,
+      "nodes_pruned": 0,
+      "solution": "(left: 6 9 21) -> 830.9488 / 33.8468 = 24.5 (left: 24.5 830.9488)",
+      "steps": [
+        "(left: 6 9 21)",
+        "830.9488 / 33.8468 = 24.5 (left: 24.5 830.9488)"
+      ]
+    },
+    {
+      "case": 2,
+      "nums": [
+        7,
+        13,
+        13,
+        1
+      ],
+      "success": true,
+      "elapsed_s": 133.5,
+      "nodes_visited": 42,
+      "nodes_pruned": 0,
+      "solution": "0.98 + 153111.1110 = 153111.1110 (left: 104832.00127 153111.1110 153111.1110) -> 32 - 8 = 24 (left: 24)",
+      "steps": [
+        "0.98 + 153111.1110 = 153111.1110 (left: 104832.00127 153111.1110 153111.1110)",
+        "32 - 8 = 24 (left: 24)"
+      ]
+    },
+    {
+      "case": 3,
+      "nums": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "success": false,
+      "elapsed_s": 107.63,
+      "nodes_visited": 26,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "3 * 3 = 9 (left: 3 9 9)",
+        "27 - 9 = 18 (left: 9 18 27)",
+        "18 - 9 = 9 (left: 9 27 27)"
+      ]
+    },
+    {
+      "case": 4,
+      "nums": [
+        7,
+        5,
+        8,
+        8
+      ],
+      "success": true,
+      "elapsed_s": 55.45,
+      "nodes_visited": 22,
+      "nodes_pruned": 0,
+      "solution": "8 - 4 = 4 (left: 4 4 60) -> 8 / 3.25 doesn't yield an integer (left: 60 60 8) -> 26.25 - 2 = 24.25 (left: 24.25 8 30)",
+      "steps": [
+        "8 - 4 = 4 (left: 4 4 60)",
+        "8 / 3.25 doesn't yield an integer (left: 60 60 8)",
+        "26.25 - 2 = 24.25 (left: 24.25 8 30)"
+      ]
+    }
+  ],
+  "ollama-7b": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "success": false,
+      "elapsed_s": 125.88,
+      "nodes_visited": 4,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "- \\( 6 + 4 = 10 \\) (left: 8, 10)"
+      ]
+    },
+    {
+      "case": 2,
+      "nums": [
+        7,
+        13,
+        13,
+        1
+      ],
+      "success": false,
+      "elapsed_s": 77.76,
+      "nodes_visited": 2,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "1. \\( 13 + 1 = 14 \\) (left: 7, 13, 14)"
+      ]
+    },
+    {
+      "case": 3,
+      "nums": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "success": false,
+      "elapsed_s": 1058.8,
+      "nodes_visited": 12,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "9 - 6 = 3 (left: 3, 3)",
+        "4 + 9 = 13 (left: 10 13 13)",
+        "2. Use division: \\( \\frac{13}{13} = 1 \\) (left: 10 1)"
+      ]
+    },
+    {
+      "case": 4,
+      "nums": [
+        7,
+        5,
+        8,
+        8
+      ],
+      "success": false,
+      "elapsed_s": 17.47,
+      "nodes_visited": 0,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": []
+    }
+  ],
+  "cerebras-qwen235b": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "success": true,
+      "elapsed_s": 920.19,
+      "nodes_visited": 69,
+      "nodes_pruned": 0,
+      "solution": "**Step 1:** 9 - 6 = 3 (left: 8, 13, 3) -> 13 - 9 = 4 (left: 4 10 4) -> 6 * 4 = 24 (left: 24)",
+      "steps": [
+        "**Step 1:** 9 - 6 = 3 (left: 8, 13, 3)",
+        "13 - 9 = 4 (left: 4 10 4)",
+        "6 * 4 = 24 (left: 24)"
+      ]
+    },
+    {
+      "case": 2,
+      "nums": [
+        7,
+        13,
+        13,
+        1
+      ],
+      "success": true,
+      "elapsed_s": 261.34,
+      "nodes_visited": 32,
+      "nodes_pruned": 0,
+      "solution": "**13 × 1 = 13** (left: 7, 13, 13) — same -> 4 * 6 = 24 (left: 24)",
+      "steps": [
+        "**13 × 1 = 13** (left: 7, 13, 13) — same",
+        "4 * 6 = 24 (left: 24)"
+      ]
+    },
+    {
+      "case": 3,
+      "nums": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "success": true,
+      "elapsed_s": 175.0,
+      "nodes_visited": 23,
+      "nodes_pruned": 0,
+      "solution": "**Step 1:** 3 + 3 = 6 (left: 6, 3, 9) -> 4 * 6 = 24 (left: 24)",
+      "steps": [
+        "**Step 1:** 3 + 3 = 6 (left: 6, 3, 9)",
+        "4 * 6 = 24 (left: 24)"
+      ]
+    },
+    {
+      "case": 4,
+      "nums": [
+        7,
+        5,
+        8,
+        8
+      ],
+      "success": true,
+      "elapsed_s": 145.06,
+      "nodes_visited": 19,
+      "nodes_pruned": 0,
+      "solution": "7 - 5 = 2 (left: 8 8 2) -> **8 + 16 = 24** (left: 24)",
+      "steps": [
+        "7 - 5 = 2 (left: 8 8 2)",
+        "**8 + 16 = 24** (left: 24)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "config": {
+    "models": [
+      "qwen2.5:1.5b",
+      "qwen2.5:7b"
+    ],
+    "n_cases": 1,
+    "tot_breadth_limit": 5,
+    "tot_steps": 3,
+    "tot_n_evaluate": 1,
+    "temperature": 0.7,
+    "max_tokens": 120
+  },
+  "cases": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "classic": {
+        "bfs_success": true,
+        "bfs_solution": "13+8+9-6 = 24",
+        "bfs_nodes": 4573,
+        "bfs_elapsed_s": 0.0109,
+        "dfs_success": true,
+        "dfs_solution": "8+13-(6-9) = 24",
+        "dfs_nodes": 12,
+        "dfs_elapsed_s": 0.0002
+      }
+    }
+  ],
+  "models": {
+    "qwen2.5:1.5b": [
+      {
+        "case": 1,
+        "nums": [
+          8,
+          13,
+          6,
+          9
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "(9 - 6) / (8 - 13) * 8",
+          "raw": "(9 - 6) / (8 - 13) * 8 = 24",
+          "elapsed_s": 5.79,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "((8 - 6) /",
+          "raw": "8 - 6 = 2 (left: 2 9 13)\n2 * 9 = 18 (left: 27)\n13 / 2 = 6.5 (left: 6.5 27)\n6.5 + 2 = 8.5 (left: 8.5 27)\n8.5 - 6.5 = 2 (left: 2 27)\n2 * 9 = 18 (left: 18)\nAnswer: ((8 - 6) /",
+          "elapsed_s": 1.03,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": true,
+          "solution": "8+13+9-6 = 24",
+          "raw_success": true,
+          "steps": [
+            "8 + 13 = 21 (left: 6 9 21)",
+            "9 - 6 = 3 (left: 3 21)",
+            "21 + 3 = 24 (left: 24)"
+          ],
+          "nodes_visited": 9,
+          "nodes_pruned": 0,
+          "llm_calls": 9,
+          "elapsed_s": 7.52
+        }
+      }
+    ],
+    "qwen2.5:7b": [
+      {
+        "case": 1,
+        "nums": [
+          8,
+          13,
+          6,
+          9
+        ],
+        "io": {
+          "method": "io",
+          "success": false,
+          "solution": null,
+          "candidate": "\\[ (13 - 6) * \\left(\\frac{9}{3} + 8\\right)",
+          "raw": "To achieve 24 with the numbers 8, 13, 6, and 9 using basic arithmetic operations, we can use the following expression:\n\n\\[ (13 - 6) * \\left(\\frac{9}{3} + 8\\right) = 24 \\]\n\nHowever, since 3 is not directly given in the numbers, let's find another approach. We can also consider using the number 9 as \\(9 - 6 = 3\\) and then use it accordingly:\n\n\\[ (13 - 6) * (9 -",
+          "elapsed_s": 5.38,
+          "llm_calls": 1
+        },
+        "cot": {
+          "method": "cot",
+          "success": false,
+          "solution": null,
+          "candidate": "4. **6 * 4",
+          "raw": "Let's solve the input with the numbers 8, 13, 6, and 9 using the given rules:\n\n### Steps:\n1. **8 - 6 = 2** (left: 2, 9, 13)\n2. **13 - 9 = 4** (left: 2, 4)\n3. **2 + 4 = 6** (left: 6)\n4. **6 * 4 = 24** (left: 24)\n\n### Final Equation:\n\\[\n((8 -",
+          "elapsed_s": 3.1,
+          "llm_calls": 1
+        },
+        "tot_bfs": {
+          "method": "tot_bfs",
+          "success": false,
+          "solution": null,
+          "raw_success": false,
+          "steps": [
+            "8 + 13 = 21 (left: 6 9 21)",
+            "21 + 6 = 27 (left: 9 27)",
+            "9 + 27 = 36 (left: 36)"
+          ],
+          "nodes_visited": 27,
+          "nodes_pruned": 0,
+          "llm_calls": 20,
+          "elapsed_s": 59.25
+        }
+      }
+    ]
+  }
+}

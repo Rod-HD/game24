@@ -1,0 +1,158 @@
+{
+  "ollama-7b": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "success": false,
+      "elapsed_s": 165.26,
+      "nodes_visited": 114,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "8 + 13 = 21 (left: 6 9 21)",
+        "6 + 9 = 15 (left: 15 21)",
+        "15 + 21 = 36 (left: 36)"
+      ]
+    },
+    {
+      "case": 2,
+      "nums": [
+        7,
+        13,
+        13,
+        1
+      ],
+      "success": false,
+      "elapsed_s": 121.25,
+      "nodes_visited": 85,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "13 - 7 = 6 (left: 13 13 1)",
+        "13 + 13 = 26 (left: 1 26)",
+        "26 / 1 = 26 (left: 26)"
+      ]
+    },
+    {
+      "case": 3,
+      "nums": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "success": false,
+      "elapsed_s": 156.29,
+      "nodes_visited": 115,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "3 + 3 = 6 (left: 6 9 3)",
+        "6 + 9 = 15 (left: 3 15)",
+        "3 + 15 = 18 (left: 15 18)"
+      ]
+    },
+    {
+      "case": 4,
+      "nums": [
+        7,
+        5,
+        8,
+        8
+      ],
+      "success": false,
+      "elapsed_s": 83.03,
+      "nodes_visited": 61,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "7 + 5 = 12 (left: 8 8)",
+        "8 + 8 = 16 (left: 8 8)",
+        "8 + 8 = 16 (left: 8 8)"
+      ]
+    }
+  ],
+  "cerebras-qwen235b": [
+    {
+      "case": 1,
+      "nums": [
+        8,
+        13,
+        6,
+        9
+      ],
+      "success": true,
+      "elapsed_s": 1307.7,
+      "nodes_visited": 149,
+      "nodes_pruned": 0,
+      "solution": "13 - 9 = 4 (left: 4 6 8) -> 8 - 4 = 4 (left: 4 6) -> 4 * 6 = 24 (left: 24)",
+      "steps": [
+        "13 - 9 = 4 (left: 4 6 8)",
+        "8 - 4 = 4 (left: 4 6)",
+        "4 * 6 = 24 (left: 24)"
+      ]
+    },
+    {
+      "case": 2,
+      "nums": [
+        7,
+        13,
+        13,
+        1
+      ],
+      "success": false,
+      "elapsed_s": 2186.91,
+      "nodes_visited": 184,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "13 + 7 = 20 (left: 20 13 1)",
+        "1 / 13 = 0.077 (left: 20 0.077)",
+        "20 + 0 = 20 (left: 20)"
+      ]
+    },
+    {
+      "case": 3,
+      "nums": [
+        3,
+        3,
+        9,
+        3
+      ],
+      "success": false,
+      "elapsed_s": 2076.56,
+      "nodes_visited": 123,
+      "nodes_pruned": 0,
+      "solution": null,
+      "steps": [
+        "3 + 9 = 12 (left: 12 3 3)",
+        "3 + 3 = 6 (left: 12 6)",
+        "6 + 12 = 18 (left: 18)"
+      ]
+    },
+    {
+      "case": 4,
+      "nums": [
+        7,
+        5,
+        8,
+        8
+      ],
+      "success": true,
+      "elapsed_s": 1096.44,
+      "nodes_visited": 122,
+      "nodes_pruned": 0,
+      "solution": "7 - 5 = 2 (left: 2 8 8) -> 2 * 8 = 16 (left: 8 16) -> 8 + 16 = 24 (left: 24)",
+      "steps": [
+        "7 - 5 = 2 (left: 2 8 8)",
+        "2 * 8 = 16 (left: 8 16)",
+        "8 + 16 = 24 (left: 24)"
+      ]
+    }
+  ]
+}
